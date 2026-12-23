@@ -177,6 +177,21 @@ return
 
 	/*
 	 * ---------------------------------------------------------
+	 * Trusted hosts
+	 * ---------------------------------------------------------
+	 *
+	 * You can restrict the hostnames your application responds to by listing them here.
+	 * This provides an additional layer of protection against HTTP Host header injection attacks.
+	 *
+	 * Hostnames are matched case-insensitively and must include the port number if present in the Host header.
+	 * Leave this empty to disable host validation.
+	 */
+	'trusted_hosts' => [
+
+	],
+
+	/*
+	 * ---------------------------------------------------------
 	 * Trusted proxies
 	 * ---------------------------------------------------------
 	 *
