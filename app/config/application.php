@@ -222,6 +222,10 @@ return
 	 * handler             : Log handler(s) to use. The available options out of the box are 'ErrorLog', 'Stream' and 'Syslog'.
 	 * replace_placeholders: Should log message placeholders be replaced?
 	 * syslog              : Syslog specific options (https://linux.die.net/man/3/syslog).
+	 *
+	 * You can set each handler's minimum log level using a string ('warning') or an enum (Monolog\Level::Warning).
+	 *
+	 * 'handler' => ['Stream', 'Syslog' => 'warning']
 	 */
 	'logger' => [
 		'channel'              => 'mako',
