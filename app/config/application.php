@@ -181,9 +181,12 @@ return
 	 * ---------------------------------------------------------
 	 *
 	 * You can restrict the hostnames your application responds to by listing them here.
+	 *
 	 * This provides an additional layer of protection against HTTP Host header injection attacks.
 	 *
 	 * Hostnames are matched case-insensitively and must include the port number if present in the Host header.
+	 * Use *.example.com or *.example.com:8080 to allow all subdomains.
+	 *
 	 * Leave this empty to disable host validation.
 	 */
 	'trusted_hosts' => [
@@ -195,9 +198,13 @@ return
 	 * Trusted proxies
 	 * ---------------------------------------------------------
 	 *
-	 * If your application isn't behind a proxy you trust then you can (and should) leave this empty.
-	 * If it is behind a proxy then you can help the framework return the correct client IP (using the X-Forwarded-For header)
-	 * by listing your proxy IP address(es) here.
+	 * List the IP addresses of your trusted proxies here.
+	 *
+	 * For requests from these proxies, the framework can use the X-Forwarded-For header
+	 * to determine the client IP address and the X-Forwarded-Proto header to determine
+	 * whether the original request used HTTPS.
+	 *
+	 * Leave this empty if your application isn't behind a trusted proxy.
 	 */
 	'trusted_proxies' => [
 
