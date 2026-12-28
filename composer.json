@@ -23,8 +23,8 @@
         }
     },
     "require": {
-        "php": ">=8.5.0",
-        "mako/framework": "^13.0@dev"
+        "php": ">=8.6.0",
+        "mako/framework": "^13.0"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
